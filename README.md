@@ -15,6 +15,8 @@ I build production automations, AI agents and software products end to end — f
 
 ## Featured work
 
+Full sanitized case studies for all my projects — architecture, stack and outcomes, without source code: **[ai-case-studies](https://github.com/magoautomacoes/ai-case-studies)**
+
 - **Recuperify** — Solo-built SaaS for sales recovery using automations and AI across WhatsApp, email and SMS, with payment/e-commerce integrations. Next.js, NestJS/Node.js, PostgreSQL, Redis/BullMQ, Docker and Cloudflare.
 - **[fonteca](https://github.com/magoautomacoes/fonteca)** — Self-hosted tool to find newly opened companies in Brazil's public business registry, with a state radar and API. Go, PostgreSQL and React.
 - **IdeaForge** — AI pipeline for discovering and validating business opportunities: a council of 12 virtual mentors evaluates ideas in parallel and in debate mode, with a 6-stage validation pipeline. Next.js, TypeScript, Claude API and Supabase.
