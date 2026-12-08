@@ -15,7 +15,6 @@ I build production automations, AI agents and software products end to end — f
 
 ## Featured work
 
-- **Alumisoft (R&D)** — Internal AI automation with n8n, LLM agents, RAG and API integrations. Shipped an AI feature with an estimated saving of ~€100/month and completed a tested WhatsApp + AI agent integration for the EG 360 Support project.
 - **Recuperify** — Solo-built SaaS for sales recovery using automations and AI across WhatsApp, email and SMS, with payment/e-commerce integrations. Next.js, NestJS/Node.js, PostgreSQL, Redis/BullMQ, Docker and Cloudflare.
 - **[fonteca](https://github.com/magoautomacoes/fonteca)** — Self-hosted tool to find newly opened companies in Brazil's public business registry, with a state radar and API. Go, PostgreSQL and React.
 - **Mago Automações** — Automation, chatbots and AI education; training program that reached ~5,000 students.
