@@ -4,7 +4,7 @@
 
 I build production automations, AI agents and software products end to end — from problem discovery and solution architecture to API integration, deployment and operation. Based in Sorocaba, Brazil, and open to remote roles with international teams.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-joao--vitor--souza--santos--ia-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-vitor-souza-santos-ia/) [![YouTube](https://img.shields.io/badge/YouTube-Wizard_Academy-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@wizardacademy_ia) [![Email](https://img.shields.io/badge/Email-donvitor.souza%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:donvitor.souza@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-joao--vitor--souza--santos--ia-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-vitor-souza-santos-ia/) [![YouTube](https://img.shields.io/badge/YouTube-Wizard_Academy-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@wizardacademy_ia) [![Instagram](https://img.shields.io/badge/Instagram-magoautomacoes-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/magoautomacoes) [![Email](https://img.shields.io/badge/Email-donvitor.souza%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:donvitor.souza@outlook.com)
 
 ## What I do
 
@@ -41,6 +41,7 @@ I founded an AI automation education business and teach applied AI, n8n workflow
 - **[YouTube — Wizard Academy](https://www.youtube.com/@wizardacademy_ia)** — Video lessons and demos on AI agents, automation and productivity (in Portuguese)
 - **[The Wizard Academy](https://thewizardacademy.com.br/)** — Practical school of AI, automation and no-code tools for entrepreneurs, freelancers and agencies
 - **[Mago das Automações](https://site.magoautomacoes.com.br/)** — Training program on AI and business automation
+- **[Instagram — @magoautomacoes](https://www.instagram.com/magoautomacoes)** — Daily content on AI, automation and sales for a community of ~9,000 followers (in Portuguese)
 
 ## Philosophy
 
