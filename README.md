@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm João Vitor Souza Santos 👋
 
-<!--
-**magoautomacoes/magoautomacoes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Automation Engineer | LLM Agents, n8n, APIs & RAG** 🇧🇷
 
-Here are some ideas to get you started:
+I build production automations, AI agents and software products end to end — from problem discovery and solution architecture to API integration, deployment and operation. Based in Sorocaba, Brazil, and open to remote roles with international teams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-joao--vitor--souza--santos--ia-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-vitor-souza-santos-ia/) [![Email](https://img.shields.io/badge/Email-donvitor.souza%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:donvitor.souza@outlook.com)
+
+## What I do
+
+- Design and ship **LLM agents and RAG workflows** for real business processes
+- Automate operations with **n8n, REST APIs and webhooks**, connecting CRMs, messaging channels and internal systems
+- Build **WhatsApp + AI integrations** and automated customer-service flows
+- Turn business problems into working products: architecture, backend, frontend, database, deployment and iteration
+
+## Featured work
+
+- **Alumisoft (R&D)** — Internal AI automation with n8n, LLM agents, RAG and API integrations. Shipped an AI feature with an estimated saving of ~€100/month and completed a tested WhatsApp + AI agent integration for the EG 360 Support project.
+- **Recuperify** — Solo-built SaaS for sales recovery using automations and AI across WhatsApp, email and SMS, with payment/e-commerce integrations. Next.js, NestJS/Node.js, PostgreSQL, Redis/BullMQ, Docker and Cloudflare.
+- **[fonteca](https://github.com/magoautomacoes/fonteca)** — Self-hosted tool to find newly opened companies in Brazil's public business registry, with a state radar and API. Go, PostgreSQL and React.
+- **Mago Automações** — Automation, chatbots and AI education; training program that reached ~5,000 students.
+
+## Tech stack
+
+**AI & Automation**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)![Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)![WhatsApp](https://img.shields.io/badge/WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+
+**Software**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+**Infrastructure**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=magoautomacoes&show_icons=true&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=magoautomacoes&layout=compact&hide_border=true)
+
+## Philosophy
+
+> Technology only matters when it solves a real problem and creates measurable value. I prefer building, shipping and validating in production over collecting tools and certificates.
+
+Currently studying Systems Analysis and Development (ADS) at UNISO while building applied AI systems in production.
