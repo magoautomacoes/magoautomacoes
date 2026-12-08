@@ -34,12 +34,6 @@ I build production automations, AI agents and software products end to end — f
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## GitHub stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=magoautomacoes&show_icons=true&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=magoautomacoes&layout=compact&hide_border=true)
-
 ## Philosophy
 
 > Technology only matters when it solves a real problem and creates measurable value. I prefer building, shipping and validating in production over collecting tools and certificates.
